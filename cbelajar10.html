@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Membuat Tabel HTML</title>
+</head>
+<body>
+     <h1>cara membuat Tabel di HTML</h1>
+    <p>Kita bisa membuatnya dengan beberapa tag yang sudah disediakan di HTML.
+        Ada beberapa tag yang harus diingat untuk membuat tabel di HTML:
+        1.Tag (table) untuk membungkus tabelnya
+        2.Tag (thead) untuk membungkus bagian kepala tabel
+        3.Tag (tbody) untuk membungkus bagian body dari tabel
+        4.Tag (tr) (tabel row) untuk membuat baris
+        5.Tag (td) (table  data) untuk membuat sel
+        6.Tag (th) (table head) untuk membuat judul pada header
+    <P>
+     <h2>pengembangan dan pengaturan tabel pada HTML</h2>
+    <hr />1.kita perlu  menambahkan garis pada tabelnya.
+          (Agar Tabelnya memiliki garis, silakan tambahkan atribut border="1" di dalam tag <table></table>)
+    <hr />2.Mengatur Jarak Sel dengan Cellpadding
+          (cellpadding adalah atribut untuk mengatur jarak teks dengan garis di dalam sel)
+    <hr />3.kita bisa menambahkan warna pada sel dan baris
+          (ntuk menambahkan warna pada sel dan baris, kita bisa menambahkan atribut bgcolor di dalam tag <td> (untuk sel) atau <tr> (untuk baris).)
+    <hr />4.menggabungkan sel Tabel
+          (atribut yang digunakan untuk menggabungkan sel tabel adalah rowspan dan colspan
+           rowspan untuk menggabungkan baris;
+           colspan untuk menggabungkan kolom.)
+    <hr />5.Menyisipkan elemen yang lain ke dalam sel 
+
+      <h3> Inilah hasil dari menambahkan beberapa tag dalam pembuatan Tabel serta pengaturan dan pengembangan tabel pada HTML 
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Belajar Membuat Tabel HTML</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th colspan="3" bgcolor="blue">Rekomendasi flatshoes</th>
+        </tr>
+        <tr>
+            <td rowspan="4">
+                <img src="Flatshoes - Salin.jpg" width="200" />
+            </td>
+        </tr>
+        <tr>
+            <td>Nama</td>
+            <td>Flatshoes</td>
+            </tr>
+        <tr>
+            <td>Harga</td>
+            <td>Rp 80.000</td>
+        </tr>
+        <tr>
+            <td>Fitur</td>
+            <td>
+                <ul>
+                    <li>Dilengkapi Dokumentasi</li>
+                    <li>Ukuran tersedia: 36-40</li>
+                    <li>Bahan: kulit sintesis lembut</li>
+                    <li>Cocok untuk kuliah dan kerja</li>
+                </ul>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>
